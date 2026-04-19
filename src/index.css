@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  
+  --color-primary: #E65100;
+  --color-primary-dark: #BF360C;
+  --color-app-bg: #F8FAFC;
+  --color-card-bg: #FFFFFF;
+  --color-text-main: #0F172A;
+  --color-text-muted: #334155;
+  --color-border-main: #E2E8F0;
+  --color-success-main: #059669;
+  --color-sidebar-bg: #0F172A;
+}
+
+@layer base {
+  body {
+    @apply bg-app-bg text-text-main font-sans;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Theme Specific Components */
+.pro-card {
+  @apply bg-card-bg border border-border-main rounded-xl shadow-[0_2px_4px_rgba(0,0,0,0.02)] transition-all;
+}
+
+.pro-btn-primary {
+  @apply bg-primary hover:bg-primary-dark text-white font-semibold rounded-lg transition-all active:scale-[0.98];
+}
+
+.pro-btn-secondary {
+  @apply bg-text-main hover:bg-black text-white font-bold rounded-lg transition-all active:scale-[0.98];
+}
+
+.pro-header {
+  @apply bg-white border-b border-border-main;
+}
+
+.pro-sidebar {
+  @apply bg-sidebar-bg text-white;
+}
+
+.text-glow {
+  text-shadow: 0 0 15px rgba(255, 107, 0, 0.3);
+}
+

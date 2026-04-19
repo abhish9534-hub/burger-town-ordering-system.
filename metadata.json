@@ -1,0 +1,8 @@
+{
+  "name": "Burger Town Online Ordering",
+  "description": "A modern full-stack restaurant ordering system for Burger Town. Features AI-powered meal recommendations, real-time order tracking, and a comprehensive admin dashboard.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}
